@@ -47,7 +47,7 @@ excursion metrics instead of eyeballing raw readings.
 
 ## Reference implementation
 
-Maintained alongside resources for [péptidos en Panamá](https://www.peptidospty.com/):
+Maintained alongside resources for [panama peptidos](https://www.peptidospty.com/):
 npm/PyPI/crates/RubyGems/pub.dev packages named `registro-cadena-frio-lab`
 (pub.dev: `registro_cadena_frio_lab`).
 
